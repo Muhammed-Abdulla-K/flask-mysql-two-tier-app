@@ -58,7 +58,7 @@ article h3{margin:0 0 7px}small,.empty{color:#667085}
 </style>
 </head>
 <body><main>
-<h1>Two-Tier Notes App</h1>
+<h1>Two-Tier Notes App - by Muhammed</h1>
 <p>A Flask application connected to a MySQL database.</p>
 <form method="post" action="/add">
 <input name="title" placeholder="Note title" maxlength="150" required>
